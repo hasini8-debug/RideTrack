@@ -27,7 +27,7 @@ from reportlab.platypus import (
 # =====================================================
 
 st.set_page_config(
-    page_title="RideTrack | Bike Demand Prediction System",
+    page_title="RideTrack | Ride Track Prediction System",
     page_icon="🚲",
     layout="wide",
     initial_sidebar_state="expanded"
@@ -513,7 +513,7 @@ st.sidebar.markdown(
     """
     <div style="padding:8px 0 14px 0;">
         <div style="font-size:27px;font-weight:850;color:#B8DB79;">
-            🚲 BikeDemand
+            🚲 Ride Track
         </div>
         <div style="font-size:13px;color:#D0D9CE;">
             PREDICTION SYSTEM
